@@ -1,0 +1,33 @@
+# Blender backup files
+*.blend[0-9]*
+*.blend@
+*.autosave
+
+# Generated renders
+renders/*
+!renders/.gitkeep
+
+# Simulation caches
+blendcache_*/
+cache/
+*.bphys
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
